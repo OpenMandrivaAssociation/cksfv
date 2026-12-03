@@ -1,12 +1,12 @@
 Name:		cksfv
 Version:	1.3.14
-Release:	3
+Release:	4
 Summary:	Simple File Verification program
 License:	GPLv2+
 Group:		File tools
 Source0:	http://zakalwe.virtuaalipalvelin.net/~shd/foss/cksfv/files/%{name}-%{version}.tar.bz2
 Source1:	cksfv.bash-completion
-URL:		https://zakalwe.virtuaalipalvelin.net/~shd/foss/cksfv/
+URL:		https://zakalwe.fi/~shd/foss/cksfv/
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-root
 
 BuildRequires:	autoconf
